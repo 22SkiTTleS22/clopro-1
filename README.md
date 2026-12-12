@@ -21,3 +21,12 @@
 
 3
 
+<img width="1194" height="512" alt="neto_3 1" src="https://github.com/user-attachments/assets/5e923245-3aa1-431e-aadf-f2a4a237f07b" />
+
+<img width="1087" height="955" alt="image" src="https://github.com/user-attachments/assets/ef0722f8-33f8-4e47-b4fd-d23e8f0684d8" />
+
+<img width="1048" height="1068" alt="image" src="https://github.com/user-attachments/assets/9f7996e9-d7e4-4778-9191-f6bf61bdab2e" />
+
+<img width="1200" height="209" alt="image" src="https://github.com/user-attachments/assets/bfed9b44-2e41-4d56-9d5a-c1431e59ffed" />
+
+<img width="1196" height="255" alt="image" src="https://github.com/user-attachments/assets/c799aaeb-c1b1-47ec-8e42-676aa071d19e" />
